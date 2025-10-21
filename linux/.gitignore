@@ -1,0 +1,51 @@
+flutter/ephemeral
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.flutter-plugins
+
+# Android
+/android/.gradle/
+/android/app/build/
+/android/app/*.iml
+/android/local.properties
+/android/.idea/
+*.apk
+*.aar
+*.keystore
+
+# iOS
+/ios/Pods/
+/ios/Runner.xcworkspace/
+/ios/Runner.xcodeproj/project.xcworkspace/
+*.mode1v3
+*.mode2v3
+*.pbxuser
+*.perspectivev3
+*.xcuserstate
+*.moved-aside
+*.xcscmblueprint
+
+# VS Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.gradle/
+
+# Packages
+pubspec.lock
+
+# Misc
+.DS_Store
+*.log
+*.tmp
+*.swp
